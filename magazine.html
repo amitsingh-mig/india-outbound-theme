@@ -119,8 +119,8 @@
                   d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.79-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
               </svg>
             </a>
-            <a href="https://www.youtube.com/playlist?list=PLpuE8CAipMRCAZRtzhVhE8siUACEAeEHF"
-              rel="noopener noreferrer" target="_blank" aria-label="YouTube">
+            <a href="https://www.youtube.com/playlist?list=PLpuE8CAipMRCAZRtzhVhE8siUACEAeEHF" rel="noopener noreferrer"
+              target="_blank" aria-label="YouTube">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path
                   d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z" />
@@ -286,9 +286,12 @@
         <span class="category-label" style="color:#c4122f;">Print &amp; Digital Publication</span>
         <h1>India Outbound Magazine Archive</h1>
         <p>
-          India Outbound is India&rsquo;s only B2B travel media platform dedicated exclusively to outbound tourism. Each bi-monthly edition brings in-depth reporting, destination insights, high-level interviews with tourism ministers and NTO directors, aviation updates, and MICE industry developments.
+          India Outbound is India&rsquo;s only B2B travel media platform dedicated exclusively to outbound tourism. Each
+          bi-monthly edition brings in-depth reporting, destination insights, high-level interviews with tourism
+          ministers and NTO directors, aviation updates, and MICE industry developments.
         </p>
-        <div style="font-size:0.8125rem; font-weight:700; color:#64748b; display:flex; gap:16px; flex-wrap:wrap; margin-top:8px;">
+        <div
+          style="font-size:0.8125rem; font-weight:700; color:#64748b; display:flex; gap:16px; flex-wrap:wrap; margin-top:8px;">
           <span>ISSN: 2455-2569</span>
           <span>&bull;</span>
           <span>Bi-Monthly Publication</span>
@@ -299,247 +302,477 @@
         </div>
       </header>
 
-      <!-- Two-Column Layout -->
-      <div class="homepage-content-layout two-col">
+      <!-- Full-Width Magazine Archive Bookshelf -->
+      <div class="magazine-archive-fullwidth" style="margin-top:28px; margin-bottom:48px;">
+        <!-- Year Filter Navigation Bar -->
+        <nav class="magazine-year-filter" aria-label="Filter Magazines by Publication Year">
+          <span class="year-filter-label">Filter by Year:</span>
+          <ul class="year-filter-list">
+            <li><a href="magazine.html" class="year-filter-btn active">All</a></li>
+            <li><a href="magazine.html?year=2026" class="year-filter-btn">2026</a></li>
+            <li><a href="magazine.html?year=2025" class="year-filter-btn">2025</a></li>
+            <li><a href="magazine.html?year=2024" class="year-filter-btn">2024</a></li>
+            <li><a href="magazine.html?year=2023" class="year-filter-btn">2023</a></li>
+            <li><a href="magazine.html?year=2022" class="year-filter-btn">2022</a></li>
+            <li><a href="magazine.html?year=2021" class="year-filter-btn">2021</a></li>
+            <li><a href="magazine.html?year=2020" class="year-filter-btn">2020</a></li>
+            <li><a href="magazine.html?year=2019" class="year-filter-btn">2019</a></li>
+            <li><a href="magazine.html?year=2018" class="year-filter-btn">2018</a></li>
+          </ul>
+        </nav>
 
-        <!-- LEFT COLUMN: Magazine Grid Feed -->
-        <div class="homepage-main-content">
-          <div class="section-title-wrap">
-            <h2 class="section-heading-title">
-              <span class="heading-accent">Recent Editions</span>
-            </h2>
-          </div>
+        <div class="section-title-wrap">
+          <h2 class="section-heading-title">
+            <span class="heading-accent">Recent Editions</span>
+          </h2>
+        </div>
 
-          <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:24px; margin-bottom:40px;">
-
-            <!-- Issue 1: Sep-Oct 2026 -->
-            <article class="magazine-cover-card" style="background:#ffffff; border:1px solid #e2e8f0; padding:16px; display:flex; flex-direction:column;">
-              <div class="cover-media" style="position:relative; aspect-ratio:3/4.2; margin-bottom:12px; overflow:hidden; border:1px solid #cbd5e1;">
-                <span class="current-issue-badge" style="position:absolute; top:8px; right:8px; background:#ffd012; color:#111; font-size:10px; font-weight:800; padding:3px 6px; z-index:2;">LATEST ISSUE</span>
-                <a href="magazine-detail.html" aria-label="Read Sep - Oct 2026 Issue">
-                  <img src="https://indiaoutbound.info/wp-content/uploads/2026/09/Cover-India-Outbound-Sep-Oct-2026-1-scaled-300x424.jpg"
-                    alt="India Outbound Sep - Oct 2026 Issue Cover" width="300" height="424" style="width:100%; height:100%; object-fit:cover;" loading="lazy">
-                </a>
-              </div>
-              <div class="cover-period" style="font-size:0.75rem; font-weight:700; color:#c4122f; text-transform:uppercase;">September &ndash; October 2026</div>
-              <h3 style="font-family:var(--font-editorial, 'Playfair Display', Georgia, serif); font-size:1.15rem; margin:6px 0 8px; line-height:1.35;">
-                <a href="magazine-detail.html" style="color:#111; text-decoration:none;">Festive Travel &amp; Emerging European Gateways</a>
-              </h3>
-              <p style="font-size:0.85rem; color:#64748b; line-height:1.5; margin:0 0 16px; flex:1;">
-                Surging outbound bookings for Diwali and winter holidays, deep-dives into Spain, France, and Switzerland route expansions, and luxury hospitality trends.
-              </p>
-              <a href="magazine-detail.html" class="btn-primary" style="text-align:center; padding:8px 16px; font-size:0.8125rem;">Explore Issue &rarr;</a>
-            </article>
-
-            <!-- Issue 2: Jul-Aug 2026 -->
-            <article class="magazine-cover-card" style="background:#ffffff; border:1px solid #e2e8f0; padding:16px; display:flex; flex-direction:column;">
-              <div class="cover-media" style="position:relative; aspect-ratio:3/4.2; margin-bottom:12px; overflow:hidden; border:1px solid #cbd5e1;">
-                <a href="magazine-detail.html" aria-label="Read Jul - Aug 2026 Issue">
-                  <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=300&h=424&q=80"
-                    alt="India Outbound Jul - Aug 2026 Issue Cover" width="300" height="424" style="width:100%; height:100%; object-fit:cover;" loading="lazy">
-                </a>
-              </div>
-              <div class="cover-period" style="font-size:0.75rem; font-weight:700; color:#c4122f; text-transform:uppercase;">July &ndash; August 2026</div>
-              <h3 style="font-family:var(--font-editorial, 'Playfair Display', Georgia, serif); font-size:1.15rem; margin:6px 0 8px; line-height:1.35;">
-                <a href="magazine-detail.html" style="color:#111; text-decoration:none;">Island Escapes &amp; Luxury Cruise Horizons</a>
-              </h3>
-              <p style="font-size:0.85rem; color:#64748b; line-height:1.5; margin:0 0 16px; flex:1;">
-                Spotlight on high-yield island getaways in the Indian Ocean, Caribbean cruise partnerships, and the booming cruise passenger demographic.
-              </p>
-              <a href="magazine-detail.html" class="btn-primary" style="text-align:center; padding:8px 16px; font-size:0.8125rem;">Explore Issue &rarr;</a>
-            </article>
-
-            <!-- Issue 3: May-Jun 2026 -->
-            <article class="magazine-cover-card" style="background:#ffffff; border:1px solid #e2e8f0; padding:16px; display:flex; flex-direction:column;">
-              <div class="cover-media" style="position:relative; aspect-ratio:3/4.2; margin-bottom:12px; overflow:hidden; border:1px solid #cbd5e1;">
-                <a href="magazine-detail.html" aria-label="Read May - Jun 2026 Issue">
-                  <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=300&h=424&q=80"
-                    alt="India Outbound May - Jun 2026 Issue Cover" width="300" height="424" style="width:100%; height:100%; object-fit:cover;" loading="lazy">
-                </a>
-              </div>
-              <div class="cover-period" style="font-size:0.75rem; font-weight:700; color:#c4122f; text-transform:uppercase;">May &ndash; June 2026</div>
-              <h3 style="font-family:var(--font-editorial, 'Playfair Display', Georgia, serif); font-size:1.15rem; margin:6px 0 8px; line-height:1.35;">
-                <a href="magazine-detail.html" style="color:#111; text-decoration:none;">Summer Outbound: Family Travel Dynamics</a>
-              </h3>
-              <p style="font-size:0.85rem; color:#64748b; line-height:1.5; margin:0 0 16px; flex:1;">
-                Analysis of family holiday spending patterns, multi-generational tour packaging, theme park destinations, and visa turnaround solutions.
-              </p>
-              <a href="magazine-detail.html" class="btn-primary" style="text-align:center; padding:8px 16px; font-size:0.8125rem;">Explore Issue &rarr;</a>
-            </article>
-
-            <!-- Issue 4: Mar-Apr 2026 -->
-            <article class="magazine-cover-card" style="background:#ffffff; border:1px solid #e2e8f0; padding:16px; display:flex; flex-direction:column;">
-              <div class="cover-media" style="position:relative; aspect-ratio:3/4.2; margin-bottom:12px; overflow:hidden; border:1px solid #cbd5e1;">
-                <a href="magazine-detail.html" aria-label="Read Mar - Apr 2026 Issue">
-                  <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=300&h=424&q=80"
-                    alt="India Outbound Mar - Apr 2026 Issue Cover" width="300" height="424" style="width:100%; height:100%; object-fit:cover;" loading="lazy">
-                </a>
-              </div>
-              <div class="cover-period" style="font-size:0.75rem; font-weight:700; color:#c4122f; text-transform:uppercase;">March &ndash; April 2026</div>
-              <h3 style="font-family:var(--font-editorial, 'Playfair Display', Georgia, serif); font-size:1.15rem; margin:6px 0 8px; line-height:1.35;">
-                <a href="magazine-detail.html" style="color:#111; text-decoration:none;">MICE Resurgence &amp; Incentive Destinations</a>
-              </h3>
-              <p style="font-size:0.85rem; color:#64748b; line-height:1.5; margin:0 0 16px; flex:1;">
-                Corporate incentive travel surges across the Middle East and Southeast Asia, featuring convention bureau subventions and state-of-the-art venues.
-              </p>
-              <a href="magazine-detail.html" class="btn-primary" style="text-align:center; padding:8px 16px; font-size:0.8125rem;">Explore Issue &rarr;</a>
-            </article>
-
-            <!-- Issue 5: Jan-Feb 2026 -->
-            <article class="magazine-cover-card" style="background:#ffffff; border:1px solid #e2e8f0; padding:16px; display:flex; flex-direction:column;">
-              <div class="cover-media" style="position:relative; aspect-ratio:3/4.2; margin-bottom:12px; overflow:hidden; border:1px solid #cbd5e1;">
-                <a href="magazine-detail.html" aria-label="Read Jan - Feb 2026 Issue">
-                  <img src="https://images.unsplash.com/photo-1508672019048-805b876b67e2?auto=format&fit=crop&w=300&h=424&q=80"
-                    alt="India Outbound Jan - Feb 2026 Issue Cover" width="300" height="424" style="width:100%; height:100%; object-fit:cover;" loading="lazy">
-                </a>
-              </div>
-              <div class="cover-period" style="font-size:0.75rem; font-weight:700; color:#c4122f; text-transform:uppercase;">January &ndash; February 2026</div>
-              <h3 style="font-family:var(--font-editorial, 'Playfair Display', Georgia, serif); font-size:1.15rem; margin:6px 0 8px; line-height:1.35;">
-                <a href="magazine-detail.html" style="color:#111; text-decoration:none;">Annual Outbound Outlook &amp; New Airline Routes</a>
-              </h3>
-              <p style="font-size:0.85rem; color:#64748b; line-height:1.5; margin:0 0 16px; flex:1;">
-                Interviews with airline CEOs, civil aviation authorities and NTO directors outlining strategic priorities and capacity targets for 2026.
-              </p>
-              <a href="magazine-detail.html" class="btn-primary" style="text-align:center; padding:8px 16px; font-size:0.8125rem;">Explore Issue &rarr;</a>
-            </article>
-
-            <!-- Issue 6: Nov-Dec 2025 -->
-            <article class="magazine-cover-card" style="background:#ffffff; border:1px solid #e2e8f0; padding:16px; display:flex; flex-direction:column;">
-              <div class="cover-media" style="position:relative; aspect-ratio:3/4.2; margin-bottom:12px; overflow:hidden; border:1px solid #cbd5e1;">
-                <a href="magazine-detail.html" aria-label="Read Nov - Dec 2025 Issue">
-                  <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=300&h=424&q=80"
-                    alt="India Outbound Nov - Dec 2025 Issue Cover" width="300" height="424" style="width:100%; height:100%; object-fit:cover;" loading="lazy">
-                </a>
-              </div>
-              <div class="cover-period" style="font-size:0.75rem; font-weight:700; color:#c4122f; text-transform:uppercase;">November &ndash; December 2025</div>
-              <h3 style="font-family:var(--font-editorial, 'Playfair Display', Georgia, serif); font-size:1.15rem; margin:6px 0 8px; line-height:1.35;">
-                <a href="magazine-detail.html" style="color:#111; text-decoration:none;">Winter Tourism &amp; Experiential Travel</a>
-              </h3>
-              <p style="font-size:0.85rem; color:#64748b; line-height:1.5; margin:0 0 16px; flex:1;">
-                Special report on alpine ski resorts, Northern Lights adventures, wellness retreats, and eco-certified properties catering to Indian high-net-worth travellers.
-              </p>
-              <a href="magazine-detail.html" class="btn-primary" style="text-align:center; padding:8px 16px; font-size:0.8125rem;">Explore Issue &rarr;</a>
-            </article>
-
-          </div>
-
-          <!-- Magazine Subscription Card -->
-          <div style="background:#1e1e1e; color:#ffffff; padding:32px; border-radius:4px; margin-bottom:32px; border-left:4px solid #ffd012;">
-            <span style="font-size:0.75rem; font-weight:700; color:#ffd012; text-transform:uppercase; letter-spacing:0.08em;">Subscribe to Print &amp; Digital</span>
-            <h3 style="font-family:var(--font-editorial, 'Playfair Display', Georgia, serif); font-size:1.5rem; margin:8px 0 10px; color:#ffffff;">
-              Never Miss an Edition of India Outbound
+        <div
+          style="display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:24px; margin-bottom:40px;">
+          <!-- Issue 1: November &ndash; December 2026 -->
+          <article class="magazine-cover-card"
+            style="background:#ffffff; border:1px solid #e2e8f0; padding:16px; display:flex; flex-direction:column;">
+            <div class="cover-media"
+              style="position:relative; aspect-ratio:3/4.2; margin-bottom:12px; overflow:hidden; border:1px solid #cbd5e1;">
+              <span class="current-issue-badge"
+                style="position:absolute; top:8px; right:8px; background:#ffd012; color:#111; font-size:10px; font-weight:800; padding:3px 6px; z-index:2;">LATEST
+                ISSUE</span>
+              <a href="magazine-detail.html" aria-label="Read November &ndash; December 2026 Issue">
+                <img src="https://indiaoutbound.info/wp-content/uploads/2026/11/IO-Nov-Dec_2026_cover-300x424.webp"
+                  alt="India Outbound November &ndash; December 2026 Issue Cover" width="300" height="424"
+                  style="width:100%; height:100%; object-fit:cover;" loading="lazy">
+              </a>
+            </div>
+            <div class="cover-period"
+              style="font-size:0.75rem; font-weight:700; color:#c4122f; text-transform:uppercase;">November &ndash;
+              December 2026</div>
+            <h3
+              style="font-family:var(--font-editorial, 'Playfair Display', Georgia, serif); font-size:1.15rem; margin:6px 0 8px; line-height:1.35;">
+              <a href="magazine-detail.html" style="color:#111; text-decoration:none;">Challenges of Unregulated Travel
+                Trade in India</a>
             </h3>
-            <p style="font-size:0.9125rem; color:#d1d5db; line-height:1.6; margin:0 0 20px; max-width:620px;">
-              Get bi-monthly print issues delivered to your corporate office across India, or enjoy instant digital access with high-resolution downloadable PDF editions.
+            <p style="font-size:0.85rem; color:#64748b; line-height:1.5; margin:0 0 16px; flex:1;">
+              In-depth analysis of the numbers driving the outbound boom, unregulated tour operator challenges, Peru's
+              rise as an emerging luxury destination, and the 27th WTTC Global Summit.
             </p>
-            <div style="display:flex; gap:16px; flex-wrap:wrap;">
-              <a href="contact.html" class="btn-primary" style="padding:10px 20px;">Request Print Subscription</a>
-              <a href="newsletter.html" class="btn-secondary" style="padding:10px 20px; background:rgba(255,255,255,0.1); color:#fff; border:1px solid #4b5563;">Join Digital Edition List</a>
+            <div style="display:flex; gap:8px;">
+              <a href="magazine-detail.html" class="btn-primary"
+                style="flex:1; text-align:center; padding:8px 12px; font-size:0.8125rem;">Read Online &rarr;</a>
+              <a href="https://indiaoutbound.info/magazine_issue/nov-dec-2026/" target="_blank"
+                rel="noopener noreferrer" class="btn-secondary"
+                style="padding:8px 10px; font-size:0.8125rem; background:#f1f5f9; color:#334155; border:1px solid #cbd5e1;"
+                title="View Live Issue Archive">&#128279;</a>
             </div>
+          </article>
+
+          <!-- Issue 2: September &ndash; October 2026 -->
+          <article class="magazine-cover-card"
+            style="background:#ffffff; border:1px solid #e2e8f0; padding:16px; display:flex; flex-direction:column;">
+            <div class="cover-media"
+              style="position:relative; aspect-ratio:3/4.2; margin-bottom:12px; overflow:hidden; border:1px solid #cbd5e1;">
+              <a href="magazine-detail.html" aria-label="Read September &ndash; October 2026 Issue">
+                <img
+                  src="https://indiaoutbound.info/wp-content/uploads/2026/09/Cover-India-Outbound-Sep-Oct-2026-1-scaled-300x424.jpg"
+                  alt="India Outbound September &ndash; October 2026 Issue Cover" width="300" height="424"
+                  style="width:100%; height:100%; object-fit:cover;" loading="lazy">
+              </a>
+            </div>
+            <div class="cover-period"
+              style="font-size:0.75rem; font-weight:700; color:#c4122f; text-transform:uppercase;">September &ndash;
+              October 2026</div>
+            <h3
+              style="font-family:var(--font-editorial, 'Playfair Display', Georgia, serif); font-size:1.15rem; margin:6px 0 8px; line-height:1.35;">
+              <a href="magazine-detail.html" style="color:#111; text-decoration:none;">Overseas Destinations Race for
+                Indian Travellers</a>
+            </h3>
+            <p style="font-size:0.85rem; color:#64748b; line-height:1.5; margin:0 0 16px; flex:1;">
+              Exploring how international tourism boards are customising campaigns for Indian couples and families,
+              European route expansions, and surging Diwali festive bookings.
+            </p>
+            <div style="display:flex; gap:8px;">
+              <a href="magazine-detail.html" class="btn-primary"
+                style="flex:1; text-align:center; padding:8px 12px; font-size:0.8125rem;">Read Online &rarr;</a>
+              <a href="https://indiaoutbound.info/magazine_issue/sept-oct-2026/" target="_blank"
+                rel="noopener noreferrer" class="btn-secondary"
+                style="padding:8px 10px; font-size:0.8125rem; background:#f1f5f9; color:#334155; border:1px solid #cbd5e1;"
+                title="View Live Issue Archive">&#128279;</a>
+            </div>
+          </article>
+
+          <!-- Issue 3: July &ndash; August 2026 -->
+          <article class="magazine-cover-card"
+            style="background:#ffffff; border:1px solid #e2e8f0; padding:16px; display:flex; flex-direction:column;">
+            <div class="cover-media"
+              style="position:relative; aspect-ratio:3/4.2; margin-bottom:12px; overflow:hidden; border:1px solid #cbd5e1;">
+              <a href="magazine-detail.html" aria-label="Read July &ndash; August 2026 Issue">
+                <img
+                  src="https://indiaoutbound.info/wp-content/uploads/2026/07/India-Outbound-Jul-Aug-2026-Cover-300x424.jpg"
+                  alt="India Outbound July &ndash; August 2026 Issue Cover" width="300" height="424"
+                  style="width:100%; height:100%; object-fit:cover;" loading="lazy">
+              </a>
+            </div>
+            <div class="cover-period"
+              style="font-size:0.75rem; font-weight:700; color:#c4122f; text-transform:uppercase;">July &ndash; August
+              2026</div>
+            <h3
+              style="font-family:var(--font-editorial, 'Playfair Display', Georgia, serif); font-size:1.15rem; margin:6px 0 8px; line-height:1.35;">
+              <a href="magazine-detail.html" style="color:#111; text-decoration:none;">MICE Travel Resurgence &amp;
+                Emerging Gateways</a>
+            </h3>
+            <p style="font-size:0.85rem; color:#64748b; line-height:1.5; margin:0 0 16px; flex:1;">
+              How Meetings, Incentives, Conferences and Exhibitions travel has become a high-yield growth engine,
+              spotlighting Indian Ocean getaways and luxury cruise horizons.
+            </p>
+            <div style="display:flex; gap:8px;">
+              <a href="magazine-detail.html" class="btn-primary"
+                style="flex:1; text-align:center; padding:8px 12px; font-size:0.8125rem;">Read Online &rarr;</a>
+              <a href="https://indiaoutbound.info/magazine_issue/july-aug-2026/" target="_blank"
+                rel="noopener noreferrer" class="btn-secondary"
+                style="padding:8px 10px; font-size:0.8125rem; background:#f1f5f9; color:#334155; border:1px solid #cbd5e1;"
+                title="View Live Issue Archive">&#128279;</a>
+            </div>
+          </article>
+
+          <!-- Issue 4: May &ndash; June 2026 -->
+          <article class="magazine-cover-card"
+            style="background:#ffffff; border:1px solid #e2e8f0; padding:16px; display:flex; flex-direction:column;">
+            <div class="cover-media"
+              style="position:relative; aspect-ratio:3/4.2; margin-bottom:12px; overflow:hidden; border:1px solid #cbd5e1;">
+              <a href="magazine-detail.html" aria-label="Read May &ndash; June 2026 Issue">
+                <img
+                  src="https://indiaoutbound.info/wp-content/uploads/2026/05/India-Outbound-may-june-final-cover-scaled-300x424.jpg"
+                  alt="India Outbound May &ndash; June 2026 Issue Cover" width="300" height="424"
+                  style="width:100%; height:100%; object-fit:cover;" loading="lazy">
+              </a>
+            </div>
+            <div class="cover-period"
+              style="font-size:0.75rem; font-weight:700; color:#c4122f; text-transform:uppercase;">May &ndash; June 2026
+            </div>
+            <h3
+              style="font-family:var(--font-editorial, 'Playfair Display', Georgia, serif); font-size:1.15rem; margin:6px 0 8px; line-height:1.35;">
+              <a href="magazine-detail.html" style="color:#111; text-decoration:none;">FIFA World Cup 2026 &amp; Sports
+                Tourism Surge</a>
+            </h3>
+            <p style="font-size:0.85rem; color:#64748b; line-height:1.5; margin:0 0 16px; flex:1;">
+              With the FIFA World Cup approaching, we spotlight sports tourism expansion, North American airline
+              gateways, and evolving multi-generational family vacation dynamics.
+            </p>
+            <div style="display:flex; gap:8px;">
+              <a href="magazine-detail.html" class="btn-primary"
+                style="flex:1; text-align:center; padding:8px 12px; font-size:0.8125rem;">Read Online &rarr;</a>
+              <a href="https://indiaoutbound.info/magazine_issue/may-june-2026/" target="_blank"
+                rel="noopener noreferrer" class="btn-secondary"
+                style="padding:8px 10px; font-size:0.8125rem; background:#f1f5f9; color:#334155; border:1px solid #cbd5e1;"
+                title="View Live Issue Archive">&#128279;</a>
+            </div>
+          </article>
+
+          <!-- Issue 5: March &ndash; April 2026 -->
+          <article class="magazine-cover-card"
+            style="background:#ffffff; border:1px solid #e2e8f0; padding:16px; display:flex; flex-direction:column;">
+            <div class="cover-media"
+              style="position:relative; aspect-ratio:3/4.2; margin-bottom:12px; overflow:hidden; border:1px solid #cbd5e1;">
+              <a href="magazine-detail.html" aria-label="Read March &ndash; April 2026 Issue">
+                <img
+                  src="https://indiaoutbound.info/wp-content/uploads/2026/03/IO_Mar-Apr_2026_COVER-scaled-300x424.jpg"
+                  alt="India Outbound March &ndash; April 2026 Issue Cover" width="300" height="424"
+                  style="width:100%; height:100%; object-fit:cover;" loading="lazy">
+              </a>
+            </div>
+            <div class="cover-period"
+              style="font-size:0.75rem; font-weight:700; color:#c4122f; text-transform:uppercase;">March &ndash; April
+              2026</div>
+            <h3
+              style="font-family:var(--font-editorial, 'Playfair Display', Georgia, serif); font-size:1.15rem; margin:6px 0 8px; line-height:1.35;">
+              <a href="magazine-detail.html" style="color:#111; text-decoration:none;">Summer Outbound Travel Outlook
+                2026</a>
+            </h3>
+            <p style="font-size:0.85rem; color:#64748b; line-height:1.5; margin:0 0 16px; flex:1;">
+              Assessing summer outbound holiday dynamics, new airline bilateral agreements, visa facilitation
+              initiatives, and high-value experiential retreats across continents.
+            </p>
+            <div style="display:flex; gap:8px;">
+              <a href="magazine-detail.html" class="btn-primary"
+                style="flex:1; text-align:center; padding:8px 12px; font-size:0.8125rem;">Read Online &rarr;</a>
+              <a href="https://indiaoutbound.info/magazine_issue/march-april-2026/" target="_blank"
+                rel="noopener noreferrer" class="btn-secondary"
+                style="padding:8px 10px; font-size:0.8125rem; background:#f1f5f9; color:#334155; border:1px solid #cbd5e1;"
+                title="View Live Issue Archive">&#128279;</a>
+            </div>
+          </article>
+
+          <!-- Issue 6: January &ndash; February 2026 -->
+          <article class="magazine-cover-card"
+            style="background:#ffffff; border:1px solid #e2e8f0; padding:16px; display:flex; flex-direction:column;">
+            <div class="cover-media"
+              style="position:relative; aspect-ratio:3/4.2; margin-bottom:12px; overflow:hidden; border:1px solid #cbd5e1;">
+              <a href="magazine-detail.html" aria-label="Read January &ndash; February 2026 Issue">
+                <img
+                  src="https://indiaoutbound.info/wp-content/uploads/2026/01/IO-Cover-IO-Jan-Feb-2026-scaled-300x424.jpg"
+                  alt="India Outbound January &ndash; February 2026 Issue Cover" width="300" height="424"
+                  style="width:100%; height:100%; object-fit:cover;" loading="lazy">
+              </a>
+            </div>
+            <div class="cover-period"
+              style="font-size:0.75rem; font-weight:700; color:#c4122f; text-transform:uppercase;">January &ndash;
+              February 2026</div>
+            <h3
+              style="font-family:var(--font-editorial, 'Playfair Display', Georgia, serif); font-size:1.15rem; margin:6px 0 8px; line-height:1.35;">
+              <a href="magazine-detail.html" style="color:#111; text-decoration:none;">Destination Shuffle: Asia Staging
+                a Strong Rebound</a>
+            </h3>
+            <p style="font-size:0.85rem; color:#64748b; line-height:1.5; margin:0 0 16px; flex:1;">
+              Focusing on the significant shuffle in outbound destination choices for Indian travellers, with Asian
+              nations staging strong rebounds alongside fresh airline seat allocations.
+            </p>
+            <div style="display:flex; gap:8px;">
+              <a href="magazine-detail.html" class="btn-primary"
+                style="flex:1; text-align:center; padding:8px 12px; font-size:0.8125rem;">Read Online &rarr;</a>
+              <a href="https://indiaoutbound.info/magazine_issue/jan-feb-2026/" target="_blank"
+                rel="noopener noreferrer" class="btn-secondary"
+                style="padding:8px 10px; font-size:0.8125rem; background:#f1f5f9; color:#334155; border:1px solid #cbd5e1;"
+                title="View Live Issue Archive">&#128279;</a>
+            </div>
+          </article>
+
+          <!-- Issue 7: November &ndash; December 2025 -->
+          <article class="magazine-cover-card"
+            style="background:#ffffff; border:1px solid #e2e8f0; padding:16px; display:flex; flex-direction:column;">
+            <div class="cover-media"
+              style="position:relative; aspect-ratio:3/4.2; margin-bottom:12px; overflow:hidden; border:1px solid #cbd5e1;">
+              <a href="magazine-detail.html" aria-label="Read November &ndash; December 2025 Issue">
+                <img src="https://indiaoutbound.info/wp-content/uploads/2025/11/IO_Nov_Dec_25_Cover-scaled-300x424.webp"
+                  alt="India Outbound November &ndash; December 2025 Issue Cover" width="300" height="424"
+                  style="width:100%; height:100%; object-fit:cover;" loading="lazy">
+              </a>
+            </div>
+            <div class="cover-period"
+              style="font-size:0.75rem; font-weight:700; color:#c4122f; text-transform:uppercase;">November &ndash;
+              December 2025</div>
+            <h3
+              style="font-family:var(--font-editorial, 'Playfair Display', Georgia, serif); font-size:1.15rem; margin:6px 0 8px; line-height:1.35;">
+              <a href="magazine-detail.html" style="color:#111; text-decoration:none;">Winter Tourism &amp; High-Yield
+                Experiential Travel</a>
+            </h3>
+            <p style="font-size:0.85rem; color:#64748b; line-height:1.5; margin:0 0 16px; flex:1;">
+              Special coverage on winter tourism making an impact in the Indian market: Arctic Northern Lights
+              expeditions, alpine ski chalets, and eco-certified wellness resorts.
+            </p>
+            <div style="display:flex; gap:8px;">
+              <a href="magazine-detail.html" class="btn-primary"
+                style="flex:1; text-align:center; padding:8px 12px; font-size:0.8125rem;">Read Online &rarr;</a>
+              <a href="https://indiaoutbound.info/magazine_issue/india-outbound-november-december-2025/" target="_blank"
+                rel="noopener noreferrer" class="btn-secondary"
+                style="padding:8px 10px; font-size:0.8125rem; background:#f1f5f9; color:#334155; border:1px solid #cbd5e1;"
+                title="View Live Issue Archive">&#128279;</a>
+            </div>
+          </article>
+
+          <!-- Issue 8: September &ndash; October 2025 -->
+          <article class="magazine-cover-card"
+            style="background:#ffffff; border:1px solid #e2e8f0; padding:16px; display:flex; flex-direction:column;">
+            <div class="cover-media"
+              style="position:relative; aspect-ratio:3/4.2; margin-bottom:12px; overflow:hidden; border:1px solid #cbd5e1;">
+              <a href="magazine-detail.html" aria-label="Read September &ndash; October 2025 Issue">
+                <img
+                  src="https://indiaoutbound.info/wp-content/uploads/2025/09/India-Outbound-Set-Oct-2025-Cover-300x424.webp"
+                  alt="India Outbound September &ndash; October 2025 Issue Cover" width="300" height="424"
+                  style="width:100%; height:100%; object-fit:cover;" loading="lazy">
+              </a>
+            </div>
+            <div class="cover-period"
+              style="font-size:0.75rem; font-weight:700; color:#c4122f; text-transform:uppercase;">September &ndash;
+              October 2025</div>
+            <h3
+              style="font-family:var(--font-editorial, 'Playfair Display', Georgia, serif); font-size:1.15rem; margin:6px 0 8px; line-height:1.35;">
+              <a href="magazine-detail.html" style="color:#111; text-decoration:none;">The Overtourism Challenge &amp;
+                Sustainable Dispersal</a>
+            </h3>
+            <p style="font-size:0.85rem; color:#64748b; line-height:1.5; margin:0 0 16px; flex:1;">
+              Examining how global destination authorities are combating overtourism, promoting off-the-beaten-track
+              circuits, and working with Indian travel trade partners.
+            </p>
+            <div style="display:flex; gap:8px;">
+              <a href="magazine-detail.html" class="btn-primary"
+                style="flex:1; text-align:center; padding:8px 12px; font-size:0.8125rem;">Read Online &rarr;</a>
+              <a href="https://indiaoutbound.info/magazine_issue/set-oct-2025/" target="_blank"
+                rel="noopener noreferrer" class="btn-secondary"
+                style="padding:8px 10px; font-size:0.8125rem; background:#f1f5f9; color:#334155; border:1px solid #cbd5e1;"
+                title="View Live Issue Archive">&#128279;</a>
+            </div>
+          </article>
+
+          <!-- Issue 9: July &ndash; August 2025 -->
+          <article class="magazine-cover-card"
+            style="background:#ffffff; border:1px solid #e2e8f0; padding:16px; display:flex; flex-direction:column;">
+            <div class="cover-media"
+              style="position:relative; aspect-ratio:3/4.2; margin-bottom:12px; overflow:hidden; border:1px solid #cbd5e1;">
+              <a href="magazine-detail.html" aria-label="Read July &ndash; August 2025 Issue">
+                <img
+                  src="https://indiaoutbound.info/wp-content/uploads/2025/09/India-Outbound-Jul-Aug-2025-covar-scaled-300x424.webp"
+                  alt="India Outbound July &ndash; August 2025 Issue Cover" width="300" height="424"
+                  style="width:100%; height:100%; object-fit:cover;" loading="lazy">
+              </a>
+            </div>
+            <div class="cover-period"
+              style="font-size:0.75rem; font-weight:700; color:#c4122f; text-transform:uppercase;">July &ndash; August
+              2025</div>
+            <h3
+              style="font-family:var(--font-editorial, 'Playfair Display', Georgia, serif); font-size:1.15rem; margin:6px 0 8px; line-height:1.35;">
+              <a href="magazine-detail.html" style="color:#111; text-decoration:none;">Contrasting Geographies: Cultural
+                &amp; Remote Escapes</a>
+            </h3>
+            <p style="font-size:0.85rem; color:#64748b; line-height:1.5; margin:0 0 16px; flex:1;">
+              Exploring contrasting world regions capturing Indian travellers' imaginations: bespoke heritage routes,
+              wilderness lodges, and emerging island archipelagos.
+            </p>
+            <div style="display:flex; gap:8px;">
+              <a href="magazine-detail.html" class="btn-primary"
+                style="flex:1; text-align:center; padding:8px 12px; font-size:0.8125rem;">Read Online &rarr;</a>
+              <a href="https://indiaoutbound.info/magazine_issue/jul-aug-2025/" target="_blank"
+                rel="noopener noreferrer" class="btn-secondary"
+                style="padding:8px 10px; font-size:0.8125rem; background:#f1f5f9; color:#334155; border:1px solid #cbd5e1;"
+                title="View Live Issue Archive">&#128279;</a>
+            </div>
+          </article>
+
+          <!-- Issue 10: May &ndash; June 2025 -->
+          <article class="magazine-cover-card"
+            style="background:#ffffff; border:1px solid #e2e8f0; padding:16px; display:flex; flex-direction:column;">
+            <div class="cover-media"
+              style="position:relative; aspect-ratio:3/4.2; margin-bottom:12px; overflow:hidden; border:1px solid #cbd5e1;">
+              <a href="magazine-detail.html" aria-label="Read May &ndash; June 2025 Issue">
+                <img
+                  src="https://indiaoutbound.info/wp-content/uploads/2025/09/Cover-India-Outbound-May-Jun-2025-300x424.webp"
+                  alt="India Outbound May &ndash; June 2025 Issue Cover" width="300" height="424"
+                  style="width:100%; height:100%; object-fit:cover;" loading="lazy">
+              </a>
+            </div>
+            <div class="cover-period"
+              style="font-size:0.75rem; font-weight:700; color:#c4122f; text-transform:uppercase;">May &ndash; June 2025
+            </div>
+            <h3
+              style="font-family:var(--font-editorial, 'Playfair Display', Georgia, serif); font-size:1.15rem; margin:6px 0 8px; line-height:1.35;">
+              <a href="magazine-detail.html" style="color:#111; text-decoration:none;">Global Travel Trade Updates
+                Across Three Continents</a>
+            </h3>
+            <p style="font-size:0.85rem; color:#64748b; line-height:1.5; margin:0 0 16px; flex:1;">
+              Highlights from major international travel trade expos across Europe, Americas, and Asia, featuring NTO
+              director interviews and bilateral aviation insights.
+            </p>
+            <div style="display:flex; gap:8px;">
+              <a href="magazine-detail.html" class="btn-primary"
+                style="flex:1; text-align:center; padding:8px 12px; font-size:0.8125rem;">Read Online &rarr;</a>
+              <a href="https://indiaoutbound.info/magazine_issue/may-june-2025/" target="_blank"
+                rel="noopener noreferrer" class="btn-secondary"
+                style="padding:8px 10px; font-size:0.8125rem; background:#f1f5f9; color:#334155; border:1px solid #cbd5e1;"
+                title="View Live Issue Archive">&#128279;</a>
+            </div>
+          </article>
+
+          <!-- Issue 11: March &ndash; April 2025 -->
+          <article class="magazine-cover-card"
+            style="background:#ffffff; border:1px solid #e2e8f0; padding:16px; display:flex; flex-direction:column;">
+            <div class="cover-media"
+              style="position:relative; aspect-ratio:3/4.2; margin-bottom:12px; overflow:hidden; border:1px solid #cbd5e1;">
+              <a href="magazine-detail.html" aria-label="Read March &ndash; April 2025 Issue">
+                <img
+                  src="https://indiaoutbound.info/wp-content/uploads/2025/09/Cover-India-Outbound-Mar-Apr-2025-scaled-300x424.webp"
+                  alt="India Outbound March &ndash; April 2025 Issue Cover" width="300" height="424"
+                  style="width:100%; height:100%; object-fit:cover;" loading="lazy">
+              </a>
+            </div>
+            <div class="cover-period"
+              style="font-size:0.75rem; font-weight:700; color:#c4122f; text-transform:uppercase;">March &ndash; April
+              2025</div>
+            <h3
+              style="font-family:var(--font-editorial, 'Playfair Display', Georgia, serif); font-size:1.15rem; margin:6px 0 8px; line-height:1.35;">
+              <a href="magazine-detail.html" style="color:#111; text-decoration:none;">Exploratory Journey: Taiwan &amp;
+                Emerging East Asia</a>
+            </h3>
+            <p style="font-size:0.85rem; color:#64748b; line-height:1.5; margin:0 0 16px; flex:1;">
+              An immersive expedition into Taiwan's cultural wonders, high-speed rail itineraries, gastronomy trails,
+              and customized packages for Indian corporate groups.
+            </p>
+            <div style="display:flex; gap:8px;">
+              <a href="magazine-detail.html" class="btn-primary"
+                style="flex:1; text-align:center; padding:8px 12px; font-size:0.8125rem;">Read Online &rarr;</a>
+              <a href="https://indiaoutbound.info/magazine_issue/march-april-2025/" target="_blank"
+                rel="noopener noreferrer" class="btn-secondary"
+                style="padding:8px 10px; font-size:0.8125rem; background:#f1f5f9; color:#334155; border:1px solid #cbd5e1;"
+                title="View Live Issue Archive">&#128279;</a>
+            </div>
+          </article>
+
+          <!-- Issue 12: January &ndash; February 2025 -->
+          <article class="magazine-cover-card"
+            style="background:#ffffff; border:1px solid #e2e8f0; padding:16px; display:flex; flex-direction:column;">
+            <div class="cover-media"
+              style="position:relative; aspect-ratio:3/4.2; margin-bottom:12px; overflow:hidden; border:1px solid #cbd5e1;">
+              <a href="magazine-detail.html" aria-label="Read January &ndash; February 2025 Issue">
+                <img
+                  src="https://indiaoutbound.info/wp-content/uploads/2025/09/India-outboun-Jan-Feb-scaled-300x424.webp"
+                  alt="India Outbound January &ndash; February 2025 Issue Cover" width="300" height="424"
+                  style="width:100%; height:100%; object-fit:cover;" loading="lazy">
+              </a>
+            </div>
+            <div class="cover-period"
+              style="font-size:0.75rem; font-weight:700; color:#c4122f; text-transform:uppercase;">January &ndash;
+              February 2025</div>
+            <h3
+              style="font-family:var(--font-editorial, 'Playfair Display', Georgia, serif); font-size:1.15rem; margin:6px 0 8px; line-height:1.35;">
+              <a href="magazine-detail.html" style="color:#111; text-decoration:none;">The Global Cruise Revolution
+                &amp; Indian Voyagers</a>
+            </h3>
+            <p style="font-size:0.85rem; color:#64748b; line-height:1.5; margin:0 0 16px; flex:1;">
+              Inside the phenomenal post-pandemic expansion of the international cruise sector, new mega-ship homeports,
+              fly-cruise itineraries, and surging Indian family bookings.
+            </p>
+            <div style="display:flex; gap:8px;">
+              <a href="magazine-detail.html" class="btn-primary"
+                style="flex:1; text-align:center; padding:8px 12px; font-size:0.8125rem;">Read Online &rarr;</a>
+              <a href="https://indiaoutbound.info/magazine_issue/january-february-2025/" target="_blank"
+                rel="noopener noreferrer" class="btn-secondary"
+                style="padding:8px 10px; font-size:0.8125rem; background:#f1f5f9; color:#334155; border:1px solid #cbd5e1;"
+                title="View Live Issue Archive">&#128279;</a>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Magazine Archive Pagination -->
+        <nav class="pagination" aria-label="Magazine Archive Pagination">
+          <span class="current" aria-current="page">1</span>
+          <a href="magazine.html?page=2" aria-label="Page 2">2</a>
+          <a href="magazine.html?page=3" aria-label="Page 3">3</a>
+          <span class="pagination-dots" aria-hidden="true">&hellip;</span>
+          <a href="magazine.html?page=5" aria-label="Page 5">5</a>
+          <a href="magazine.html?page=2" class="pagination-next" aria-label="Next Page">Next &rsaquo;</a>
+        </nav>
+
+        <!-- Magazine Subscription Card -->
+        <div
+          style="background:#1e1e1e; color:#ffffff; padding:32px; border-radius:4px; margin-top:40px; margin-bottom:32px; border-left:4px solid #ffd012;">
+          <span
+            style="font-size:0.75rem; font-weight:700; color:#ffd012; text-transform:uppercase; letter-spacing:0.08em;">Subscribe
+            to Print &amp; Digital</span>
+          <h3
+            style="font-family:var(--font-editorial, 'Playfair Display', Georgia, serif); font-size:1.5rem; margin:8px 0 10px; color:#ffffff;">
+            Never Miss an Edition of India Outbound
+          </h3>
+          <p style="font-size:0.9125rem; color:#d1d5db; line-height:1.6; margin:0 0 20px; max-width:620px;">
+            Get bi-monthly print issues delivered to your corporate office across India, or enjoy instant digital access
+            with high-resolution downloadable PDF editions.
+          </p>
+          <div style="display:flex; gap:16px; flex-wrap:wrap;">
+            <a href="contact.html" class="btn-primary" style="padding:10px 20px;">Request Print Subscription</a>
+            <a href="newsletter.html" class="btn-secondary"
+              style="padding:10px 20px; background:rgba(255,255,255,0.1); color:#fff; border:1px solid #4b5563;">Join
+              Digital Edition List</a>
           </div>
+        </div>
 
-        </div><!-- /.homepage-main-content -->
-
-        <!-- RIGHT COLUMN: Shared Editorial Sidebar -->
-        <aside class="homepage-sidebar" aria-label="Editorial Sidebar">
-
-          <!-- 1. Read Our Magazine -->
-          <div class="sidebar-widget widget-magazine">
-            <div class="sidebar-widget-header">
-              <h3 class="sidebar-widget-title">Read our Magazine</h3>
-            </div>
-            <div class="sidebar-magazine-content">
-              <div class="sidebar-mag-cover-media">
-                <a href="magazine-detail.html" aria-label="Read India Outbound Sep - Oct 2026 Issue">
-                  <img
-                    src="https://indiaoutbound.info/wp-content/uploads/2026/09/Cover-India-Outbound-Sep-Oct-2026-1-scaled-300x424.jpg"
-                    alt="India Outbound Sep - Oct 2026 Cover" width="300" height="424" loading="lazy">
-                </a>
-              </div>
-              <p class="sidebar-mag-desc">
-                Comprehensive bi-monthly editions exploring international destination strategies, buyer surveys, aviation
-                growth and high-level trade interviews.
-              </p>
-              <a href="magazine-detail.html" class="btn-sidebar-magazine">Read Latest Issue &rarr;</a>
-            </div>
-          </div>
-
-          <!-- 2. Special Feature -->
-          <div class="sidebar-widget widget-special-feature">
-            <div class="sidebar-widget-header">
-              <h3 class="sidebar-widget-title">Special Feature</h3>
-            </div>
-            <div class="sidebar-compact-list">
-              <article class="sidebar-compact-item">
-                <div class="sidebar-compact-thumb">
-                  <a href="https://indiaoutbound.info/special-feature/diwali-in-abudhabi-turning-festival-of-lights-into-a-memorable-family-vacation/"
-                    tabindex="-1" aria-hidden="true">
-                    <img src="https://indiaoutbound.info/wp-content/uploads/2026/09/Yas-island-150x150.jpg"
-                      alt="Diwali in Abu Dhabi" width="75" height="56" loading="lazy">
-                  </a>
-                </div>
-                <div class="sidebar-compact-details">
-                  <h4 class="sidebar-compact-title">
-                    <a
-                      href="https://indiaoutbound.info/special-feature/diwali-in-abudhabi-turning-festival-of-lights-into-a-memorable-family-vacation/">Diwali
-                      in Abu Dhabi: Turning Festival of Lights into a memorable family vacation</a>
-                  </h4>
-                  <div class="sidebar-compact-meta">
-                    <time datetime="2026-10-22">October 2026</time>
-                  </div>
-                </div>
-              </article>
-            </div>
-          </div>
-
-          <!-- 3. Cruise Spotlight -->
-          <div class="sidebar-widget widget-cruise">
-            <div class="sidebar-widget-header">
-              <h3 class="sidebar-widget-title">Cruise</h3>
-              <a href="cruise.html" class="sidebar-view-all">View All &rarr;</a>
-            </div>
-            <div class="sidebar-compact-list">
-              <article class="sidebar-compact-item">
-                <div class="sidebar-compact-thumb">
-                  <a href="https://indiaoutbound.info/cruise/royal-caribbean-group-takes-50-pc-stake-in-jv-with-sandals-resorts/"
-                    tabindex="-1" aria-hidden="true">
-                    <img src="https://indiaoutbound.info/wp-content/uploads/2026/09/Royal-Caribbean-1024x576.jpg"
-                      alt="Royal Caribbean Sandals JV" width="75" height="56" loading="lazy">
-                  </a>
-                </div>
-                <div class="sidebar-compact-details">
-                  <h4 class="sidebar-compact-title">
-                    <a
-                      href="https://indiaoutbound.info/cruise/royal-caribbean-group-takes-50-pc-stake-in-jv-with-sandals-resorts/">Royal
-                      Caribbean Group takes 50 pc stake in JV with Sandals Resorts</a>
-                  </h4>
-                  <div class="sidebar-compact-meta">
-                    <time datetime="2026-09-01">September 2026</time>
-                  </div>
-                </div>
-              </article>
-            </div>
-          </div>
-
-          <!-- 4. Reserved Advertisement Placement -->
-          <div class="sidebar-widget widget-ad" role="complementary" aria-label="Sidebar Advertisement">
-            <div class="sidebar-ad-box">
-              <div class="sidebar-ad-labels">
-                <span class="sidebar-ad-title">AD</span>
-                <span class="sidebar-ad-subtitle">ADVERTISEMENT SPACE</span>
-              </div>
-              <div class="sidebar-ad-media">
-                <a href="advertise.html" rel="nofollow noopener" aria-label="Advertise with India Outbound">
-                  <img src="https://indiaoutbound.info/wp-content/uploads/2026/09/SquareSize_EN.webp"
-                    alt="India Outbound Advertisement Space" width="300" height="250" loading="lazy">
-                </a>
-              </div>
-            </div>
-          </div>
-
-        </aside><!-- /.homepage-sidebar -->
-
-      </div><!-- /.homepage-content-layout -->
+      </div><!-- /.magazine-archive-fullwidth -->
 
     </div><!-- /.container -->
   </main>
