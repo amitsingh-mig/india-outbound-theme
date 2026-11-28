@@ -106,12 +106,23 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
 }
 
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
+  overflow-x: clip;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
 
 body {
@@ -125,6 +136,15 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: clip;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
 }
 
 img {
@@ -5280,25 +5300,14 @@ article:hover .card-media img {
   max-height: calc(100vh - 84px);
   overflow-y: auto;
   overscroll-behavior-y: contain;
-  scrollbar-width: thin;
-  scrollbar-color: #cbd5e1 transparent;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
 
 .homepage-sidebar::-webkit-scrollbar {
-  width: 5px;
-}
-
-.homepage-sidebar::-webkit-scrollbar-track {
-  background: transparent;
-}
-
-.homepage-sidebar::-webkit-scrollbar-thumb {
-  background-color: #cbd5e1;
-  border-radius: 9999px;
-}
-
-.homepage-sidebar::-webkit-scrollbar-thumb:hover {
-  background-color: #94a3b8;
+  display: none;
+  width: 0;
+  height: 0;
 }
 
 .homepage-sidebar > .sidebar-widget {
