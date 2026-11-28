@@ -301,7 +301,7 @@ function footer() {
           <li><a href="magazine.html">Our Magazine</a></li>
           <li><a href="advertise.html">Advertise / Partner</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="newsletter.html">Newsletter</a></li>
+          <li><a href="Subscribe.html">Newsletter</a></li>
         </ul>
       </section>
       <section>
@@ -736,7 +736,7 @@ function sharedSidebar() {
     <div class="sidebar-widget-header">
       <h3 class="sidebar-widget-title">Subscribe to our newsletters</h3>
     </div>
-    <form class="sidebar-newsletter-form" action="newsletter.html" method="get">
+    <form class="sidebar-newsletter-form" action="Subscribe.html" method="get">
       <div class="newsletter-checkboxes">
         <label class="newsletter-checkbox-item">
           <input type="checkbox" name="topic_daily" checked>

@@ -5230,6 +5230,12 @@ article:hover .card-media img {
   color: #222222;
 }
 
+.article-body::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
 .article-body p {
   margin-bottom: 18px;
 }
@@ -5242,10 +5248,219 @@ article:hover .card-media img {
   font-weight: 700;
   margin: 28px 0 14px;
   color: #111111;
+  clear: both;
 }
 
 .article-body h4 {
   font-size: 1.25rem;
+}
+
+.article-inrto {
+  font-size: 1.25rem;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #252525;
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0 0 26px;
+}
+
+.article-inrto[hidden],
+.article-subtitle[hidden] {
+  display: none;
+}
+
+.article-inrto p {
+  margin-bottom: 0;
+}
+
+.article-subtitle {
+  font-family: var(--font-ui, "DM Sans", sans-serif);
+  font-size: clamp(1.15rem, 1.8vw, 1.375rem);
+  font-weight: 400;
+  line-height: 1.4;
+  color: #e50914;
+  margin: 0 0 14px;
+}
+
+.article-header-breadcrumbs {
+  padding: 0;
+  margin: 0 0 18px;
+}
+
+.article-header-breadcrumbs .breadcrumb-item a {
+  color: #e50914;
+  font-weight: 500;
+}
+
+.article-header-breadcrumbs .breadcrumb-item a:hover {
+  text-decoration: underline;
+}
+
+/* Editorial Meta Bar & Reference Image Captions (Portraits / Infographics) */
+.article-ref-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: #475569;
+  padding: 4px 0 8px;
+  margin-bottom: 8px;
+}
+
+.article-ref-meta .meta-sep {
+  color: #94a3b8;
+}
+
+.article-ref-meta a {
+  color: #111111;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.article-ref-meta a[rel="author"] {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.article-ref-meta a:hover {
+  color: #c4122f;
+}
+
+.article-ref-share {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.article-body .wp-caption {
+  max-width: 100%;
+  margin: 18px 0 22px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+.article-body .wp-caption img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.article-body .wp-caption.aligncenter {
+  width: 100%;
+  clear: both;
+  margin: 24px auto;
+}
+
+.article-body .wp-caption.alignright {
+  float: right;
+  clear: right;
+  width: 216px;
+  max-width: 45%;
+  margin: 6px 0 18px 24px;
+}
+
+.article-body .wp-caption.alignleft {
+  float: left;
+  clear: left;
+  width: 216px;
+  max-width: 45%;
+  margin: 6px 24px 18px 0;
+}
+
+.article-body .wp-caption.wp-caption-infographic.alignright,
+.article-body .wp-caption.wp-caption-infographic.alignleft {
+  width: 340px;
+  max-width: 48%;
+}
+
+.article-body .wp-caption-text {
+  margin: 0;
+  padding: 9px 12px;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: #475569;
+  border-top: 1px solid #e2e8f0;
+  background: #f8fafc;
+  text-align: center;
+}
+
+@media (max-width: 680px) {
+  .article-ref-share {
+    margin-left: 0;
+    width: 100%;
+    padding-top: 6px;
+  }
+
+  .article-body .wp-caption.alignright,
+  .article-body .wp-caption.alignleft,
+  .article-body .wp-caption.wp-caption-infographic.alignright,
+  .article-body .wp-caption.wp-caption-infographic.alignleft {
+    float: none;
+    width: 100%;
+    max-width: 360px;
+    margin: 20px auto;
+  }
+}
+
+.article-body a {
+  color: var(--io-blue-accent, #006699);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.article-body a:hover {
+  color: #c4122f;
+}
+
+.article-also-read {
+  margin: 20px 0;
+  font-family: var(--font-ui, "DM Sans", sans-serif);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: #222222;
+  font-style: italic;
+}
+
+.article-also-read .also-read-label,
+.article-also-read strong {
+  font-weight: 700;
+  color: #111111;
+  margin-right: 4px;
+}
+
+.article-also-read a {
+  color: var(--io-blue-accent, #006699);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  word-break: break-word;
+}
+
+.article-also-read a:hover,
+.article-also-read a:focus-visible {
+  color: #c4122f;
+  text-decoration-thickness: 2px;
+}
+
+@media (max-width: 768px) {
+  .article-inrto {
+    font-size: 1.125rem;
+    line-height: 1.65;
+  }
+
+  .article-body,
+  .article-also-read {
+    font-size: 1rem;
+    line-height: 1.7;
+  }
 }
 
 .share-row,
@@ -7094,9 +7309,9 @@ article:hover .card-media img {
   font-family: var(--font-editorial, "Playfair Display", Georgia, serif);
   font-size: clamp(2rem, 3.8vw, 2.85rem);
   font-weight: 700;
-  line-height: 1.2;
+  line-height: 1.18;
   color: #111111;
-  margin: 0 0 16px;
+  margin: 0 0 10px;
 }
 
 .article-standfirst {

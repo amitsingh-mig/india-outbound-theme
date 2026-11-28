@@ -18,7 +18,7 @@ india-outbound-theme/
 ├── team.html                             # Editorial team page (leadership & bureaus)
 ├── advertise.html                        # Multi-platform advertising specifications
 ├── contact.html                          # Dual bureau contact directory & forms
-├── newsletter.html                       # Segmented B2B newsletter subscriptions
+├── Subscribe.html                       # Segmented B2B newsletter subscriptions
 ├── article.html                          # Single post editorial template
 ├── author.html                           # Author archive profile
 ├── tag.html                              # Tag / Topic archive
