@@ -951,27 +951,30 @@ label[tabindex="0"]:focus-visible {
 .social-brand-links {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 7px;
+  padding-right: 12px;
+  border-right: 1px solid #d1d5db;
 }
 
 .social-brand-links a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 28px;
-  height: 28px;
+  width: 24px;
+  height: 24px;
   border-radius: 50%;
-  transition: transform 0.18s ease, opacity 0.18s ease;
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, opacity 0.2s ease;
 }
 
 .social-brand-links a:hover {
-  transform: translateY(-1px);
-  opacity: 0.88;
+  transform: translateY(-2px) scale(1.06);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.14);
+  opacity: 0.94;
 }
 
 .social-brand-links img {
-  width: 28px;
-  height: 28px;
+  width: 24px;
+  height: 24px;
   display: block;
 }
 
@@ -1044,16 +1047,22 @@ label[tabindex="0"]:focus-visible {
   margin-right: 4px;
 }
 
-.primary-nav-editorial .nav-item.current-menu-item>a,
-.primary-nav-editorial .nav-item>a[aria-current="page"] {
+.primary-nav-editorial .nav-item.current-menu-item>a:not(.nav-green-ribbon),
+.primary-nav-editorial .nav-item>a[aria-current="page"]:not(.nav-green-ribbon) {
   background: linear-gradient(135deg, #ffc400 0%, #f0b400 100%) !important;
   color: #222222 !important;
   font-weight: 800 !important;
-  letter-spacing: 0.08em;
-  padding: 0 22px 0 16px;
-  clip-path: polygon(0 0, 100% 0, calc(100% - 11px) 100%, 0 100%);
+  letter-spacing: 0.07em;
+  padding: 0 20px;
+  clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
   box-shadow: none !important;
   text-shadow: none !important;
+}
+
+.primary-nav-editorial .nav-home-flagship.current-menu-item>a,
+.primary-nav-editorial .nav-home-flagship>a[aria-current="page"] {
+  padding: 0 22px 0 16px;
+  clip-path: polygon(0 0, 100% 0, calc(100% - 11px) 100%, 0 100%);
 }
 
 .primary-nav-editorial .nav-item.current-menu-item>a::after,
@@ -1061,8 +1070,8 @@ label[tabindex="0"]:focus-visible {
   display: none !important;
 }
 
-.primary-nav-editorial .nav-item.current-menu-item>a:hover,
-.primary-nav-editorial .nav-item>a[aria-current="page"]:hover {
+.primary-nav-editorial .nav-item.current-menu-item>a:not(.nav-green-ribbon):hover,
+.primary-nav-editorial .nav-item>a[aria-current="page"]:not(.nav-green-ribbon):hover {
   background: linear-gradient(135deg, #ffd133 0%, #ffc400 100%) !important;
   color: #111111 !important;
 }
@@ -1086,6 +1095,14 @@ label[tabindex="0"]:focus-visible {
   clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
   box-shadow: inset 0 3px 0 rgba(255, 255, 255, 0.16), inset 0 -3px 0 rgba(0, 0, 0, 0.25) !important;
   transition: filter 0.2s ease, transform 0.2s ease !important;
+}
+
+.primary-nav-editorial .nav-item.current-menu-item>a.nav-green-ribbon,
+.primary-nav-editorial .nav-item>a.nav-green-ribbon[aria-current="page"] {
+  background: linear-gradient(135deg, #009c00 0%, #008000 55%, #006400 100%) !important;
+  color: #ffffff !important;
+  font-weight: 800 !important;
+  box-shadow: inset 0 3px 0 rgba(255, 255, 255, 0.35), inset 0 -3px 0 rgba(0, 0, 0, 0.3) !important;
 }
 
 .primary-nav-editorial .nav-green-ribbon:hover {
@@ -2787,6 +2804,7 @@ article:hover .card-media img {
   height: auto;
   aspect-ratio: 737 / 116;
   object-fit: cover;
+  object-position: center;
 }
 
 @media (max-width: 768px) {
@@ -4401,7 +4419,9 @@ article:hover .card-media img {
   }
 
   .topbar-right {
+    flex-wrap: wrap;
     justify-content: center;
+    gap: 10px;
   }
 
   .brand-row,
@@ -4429,6 +4449,17 @@ article:hover .card-media img {
   .regional-links a {
     font-size: 11px;
     padding: 3px 6px;
+  }
+
+  .social-brand-links {
+    gap: 5px;
+    padding-right: 8px;
+  }
+
+  .social-brand-links a,
+  .social-brand-links img {
+    width: 22px;
+    height: 22px;
   }
 
   .brand-logo,
@@ -5292,12 +5323,126 @@ article:hover .card-media img {
   text-decoration: underline;
 }
 
-/* A. Read Our Magazine */
+/* A. Read Our Magazine Carousel Widget */
+.sidebar-widget-title-highlight {
+  display: inline-block;
+  background-color: #ffd012;
+  color: #111111;
+  font-size: 0.95rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding: 4px 10px;
+}
+
 .sidebar-magazine-content {
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
+}
+
+.mag-carousel {
+  width: 100%;
+  max-width: 260px;
+  margin: 0 auto 14px;
+}
+
+.mag-carousel-viewport {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background-color: #f7f7f7;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.mag-carousel-track {
+  display: flex;
+  width: 100%;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.mag-carousel-slide {
+  flex: 0 0 100%;
+  width: 100%;
+}
+
+.mag-slide-link {
+  display: block;
+  width: 100%;
+  cursor: pointer;
+}
+
+.mag-slide-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 300 / 424;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.mag-slide-link:hover img {
+  transform: scale(1.02);
+}
+
+.mag-carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background-color: rgba(17, 17, 17, 0.72);
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.mag-carousel-btn:hover {
+  background-color: #ffd012;
+  border-color: #ffd012;
+  color: #111111;
+  transform: translateY(-50%) scale(1.08);
+}
+
+.mag-carousel-prev {
+  left: 8px;
+}
+
+.mag-carousel-next {
+  right: 8px;
+}
+
+.mag-carousel-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin-top: 12px;
+}
+
+.mag-carousel-dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: none;
+  border-radius: 9999px;
+  background-color: #cbd5e1;
+  cursor: pointer;
+  transition: width 0.22s ease, background-color 0.22s ease;
+}
+
+.mag-carousel-dot.is-active {
+  width: 20px;
+  background-color: #1a1a1a;
 }
 
 .sidebar-mag-cover-media {
@@ -5331,17 +5476,20 @@ article:hover .card-media img {
   background-color: #1a1a1a;
   color: #ffffff !important;
   text-align: center;
-  font-size: 0.875rem;
-  font-weight: 600;
-  padding: 11px 16px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 12px 16px;
   text-decoration: none;
   border-radius: 0;
-  transition: background-color 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease;
   box-sizing: border-box;
 }
 
 .btn-sidebar-magazine:hover {
   background-color: #333333;
+  color: #ffd012 !important;
 }
 
 /* B & C. Compact Article Listings (Special Feature & Cruise) */
