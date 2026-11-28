@@ -2827,6 +2827,39 @@ article:hover .card-media img {
   object-position: center;
 }
 
+.home-banner-slider {
+  position: relative;
+  width: 100%;
+  max-width: 737px;
+  margin-inline: auto;
+  overflow: hidden;
+  background-color: #f4f5f7;
+  border: 1px solid var(--io-grey-border);
+  border-radius: var(--radius-xs);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  aspect-ratio: 737 / 116;
+}
+
+.home-banner-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.55s ease;
+}
+
+.home-banner-slide {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  display: block;
+  line-height: 0;
+}
+
+.home-banner-slide .home-banner-img {
+  width: 100%;
+  height: 100%;
+}
+
 @media (max-width: 768px) {
   .home-banner-placement {
     padding-block: 18px;
@@ -5576,8 +5609,8 @@ article:hover .card-media img {
 /* A. Read Our Magazine Carousel Widget */
 .sidebar-widget-title-highlight {
   display: inline-block;
-  background-color: #ffd012;
-  color: #111111;
+  background-color: #c4122f;
+  color: #ffffff;
   font-size: 0.95rem;
   font-weight: 800;
   text-transform: uppercase;
@@ -5657,9 +5690,9 @@ article:hover .card-media img {
 }
 
 .mag-carousel-btn:hover {
-  background-color: #ffd012;
-  border-color: #ffd012;
-  color: #111111;
+  background-color: #c4122f;
+  border-color: #c4122f;
+  color: #ffffff;
   transform: translateY(-50%) scale(1.08);
 }
 
@@ -5738,8 +5771,8 @@ article:hover .card-media img {
 }
 
 .btn-sidebar-magazine:hover {
-  background-color: #333333;
-  color: #ffd012 !important;
+  background-color: #c4122f;
+  color: #ffffff !important;
 }
 
 /* B & C. Compact Article Listings (Special Feature & Cruise) */

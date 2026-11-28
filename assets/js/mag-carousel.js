@@ -99,10 +99,53 @@
     });
   }
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initMagCarousels);
-  } else {
+  function initHomeBannerSliders() {
+    var sliders = document.querySelectorAll('.home-banner-slider');
+    if (!sliders.length) return;
+    var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    sliders.forEach(function (slider) {
+      var track = slider.querySelector('.home-banner-track');
+      var slides = slider.querySelectorAll('.home-banner-slide');
+      if (!track || slides.length < 2) return;
+
+      var idx = 0;
+      var timer = null;
+
+      function advance() {
+        idx = (idx + 1) % slides.length;
+        track.style.transform = 'translateX(-' + (idx * 100) + '%)';
+      }
+
+      function start() {
+        if (reducedMotion || timer) return;
+        timer = window.setInterval(advance, 4000);
+      }
+
+      function stop() {
+        if (timer) {
+          window.clearInterval(timer);
+          timer = null;
+        }
+      }
+
+      slider.addEventListener('mouseenter', stop);
+      slider.addEventListener('mouseleave', start);
+      slider.addEventListener('focusin', stop);
+      slider.addEventListener('focusout', start);
+      start();
+    });
+  }
+
+  function initAllCarousels() {
     initMagCarousels();
+    initHomeBannerSliders();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initAllCarousels);
+  } else {
+    initAllCarousels();
   }
 })();
 
