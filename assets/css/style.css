@@ -4437,14 +4437,30 @@ article:hover .card-media img {
 @media (max-width: 768px) {
   .topbar-inner {
     flex-direction: column;
-    padding-block: 8px;
-    gap: 8px;
+    padding-block: 5px;
+    gap: 5px;
     text-align: center;
   }
 
   .regional-links {
-    justify-content: center;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    max-width: 100%;
+    justify-content: flex-start;
     gap: 4px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .regional-links::-webkit-scrollbar {
+    display: none;
+  }
+
+  .regional-links a {
+    white-space: nowrap;
+    flex-shrink: 0;
+    font-size: 11px;
+    padding: 3px 7px;
   }
 
   .regional-label {
@@ -4456,18 +4472,24 @@ article:hover .card-media img {
   .topbar-right {
     flex-wrap: wrap;
     justify-content: center;
-    gap: 10px;
+    gap: 8px;
   }
 
   .brand-row,
-  .brand-inner {
-    padding-block: 14px;
-    gap: 12px;
+  .brand-inner,
+  .brand-row-classic {
+    padding-block: 8px;
+    gap: 6px;
   }
 
   .brand-logo,
   .logo-link {
-    width: 200px;
+    width: 155px;
+  }
+
+  .primary-nav-editorial .nav-inner {
+    min-height: 44px;
+    padding-block: 3px;
   }
 }
 
@@ -4499,7 +4521,7 @@ article:hover .card-media img {
 
   .brand-logo,
   .logo-link {
-    width: 190px;
+    width: 145px;
   }
 
   .focus-primary-title {
@@ -7465,6 +7487,70 @@ article:hover .card-media img {
   border-top: 1px solid #e2e8f0;
   display: flex;
   justify-content: space-between;
+}
+
+@media (max-width: 768px) {
+  .site-main {
+    padding-top: 4px;
+  }
+
+  .single-article-page .homepage-content-layout,
+  .homepage-content-layout.two-col {
+    margin-top: 10px;
+    gap: 24px;
+  }
+
+  .article-header {
+    margin-bottom: 10px;
+  }
+
+  .article-main-title {
+    font-size: clamp(1.375rem, 5.2vw, 1.75rem);
+    line-height: 1.2;
+    margin: 0 0 6px;
+  }
+
+  .article-subtitle {
+    font-size: 0.9375rem;
+    line-height: 1.38;
+    margin: 0 0 8px;
+  }
+
+  .article-ref-meta {
+    font-size: 0.78rem;
+    line-height: 1.4;
+    gap: 4px 7px;
+    padding: 2px 0 4px;
+    margin-bottom: 6px;
+  }
+
+  .article-ref-share {
+    padding-top: 2px;
+    gap: 6px;
+  }
+
+  .share-btn {
+    width: 28px;
+    height: 28px;
+  }
+
+  .article-header-breadcrumbs {
+    font-size: 0.75rem;
+    margin: 0 0 10px;
+  }
+
+  .article-featured-image {
+    margin-bottom: 16px;
+  }
+
+  .article-featured-caption {
+    padding: 7px 10px;
+    font-size: 0.75rem;
+  }
+
+  .section-focus {
+    padding-top: 8px;
+  }
 }
 
 .article-callout-box {
