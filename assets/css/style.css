@@ -5241,6 +5241,8 @@ article:hover .card-media img {
   margin: 8px 0 12px;
 }
 
+
+
 .article-deck {
   font-size: 1.1875rem;
   line-height: 1.5;
@@ -7504,11 +7506,12 @@ article:hover .card-media img {
     margin-bottom: 10px;
   }
 
-  .article-main-title {
+  /* .article-header h1,
+  .article-header .article-main-title {
     font-size: clamp(1.375rem, 5.2vw, 1.75rem);
     line-height: 1.2;
     margin: 0 0 6px;
-  }
+  } */
 
   .article-subtitle {
     font-size: 0.9375rem;
@@ -8639,6 +8642,13 @@ article:hover .card-media img {
 }
 
 @media (max-width: 640px) {
+  
+ .article-header h1 {
+    font-size: 1.65rem;
+    line-height: 1.2;
+    margin: 4px 0 8px;
+  }
+
   .team-hero {
     padding: 16px 0 28px;
   }
@@ -8705,6 +8715,21 @@ article:hover .card-media img {
   .btn-pitch-primary,
   .btn-pitch-secondary {
     width: 100%;
+  }
+}
+
+
+@media (max-width: 480px ) {
+  .article-header h1 {
+    font-size: 1.4rem;
+    line-height: 1.1;
+    margin: 2px 0 6px;
+  }
+
+  .article-header .article-subtitle {
+    font-size: 0.9rem;
+    line-height: 1.3;
+    margin: 0 0 6px;
   }
 }
 
