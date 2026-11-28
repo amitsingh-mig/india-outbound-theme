@@ -3887,7 +3887,6 @@ article:hover .card-media img {
 
   .homepage-sidebar {
     width: 100%;
-    margin-top: 24px;
   }
 
   .wire-list {
@@ -5269,11 +5268,41 @@ article:hover .card-media img {
    Identical across Homepage, All Category Pages, All Article Pages
    ============================================================ */
 .homepage-sidebar {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 68px;
+  align-self: start;
   display: flex;
   flex-direction: column;
   gap: 20px;
   width: 100%;
   max-width: 340px;
+  max-height: calc(100vh - 84px);
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+.homepage-sidebar::-webkit-scrollbar {
+  width: 5px;
+}
+
+.homepage-sidebar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.homepage-sidebar::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 9999px;
+}
+
+.homepage-sidebar::-webkit-scrollbar-thumb:hover {
+  background-color: #94a3b8;
+}
+
+.homepage-sidebar > .sidebar-widget {
+  flex-shrink: 0;
 }
 
 .sidebar-widget {
@@ -5721,7 +5750,11 @@ article:hover .card-media img {
   }
   
   .homepage-sidebar {
+    position: static;
+    top: auto;
     max-width: 100%;
+    max-height: none;
+    overflow-y: visible;
     margin-top: 20px;
   }
 
