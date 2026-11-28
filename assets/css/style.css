@@ -3874,15 +3874,6 @@ article:hover .card-media img {
     border-bottom: 1px solid var(--io-grey-border);
   }
 
-  .homepage-content-layout {
-    grid-template-columns: 1fr 300px;
-    gap: 20px;
-  }
-
-  .homepage-sidebar {
-    width: 300px;
-  }
-
   .interviews-grid,
   .destinations-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -3899,14 +3890,6 @@ article:hover .card-media img {
   .focus-sidebar-wire {
     grid-column: span 1;
     margin-top: 10px;
-  }
-
-  .homepage-content-layout {
-    grid-template-columns: 1fr;
-  }
-
-  .homepage-sidebar {
-    width: 100%;
   }
 
   .wire-list {
@@ -5450,6 +5433,28 @@ article:hover .card-media img {
   text-decoration-thickness: 2px;
 }
 
+.category-empty-state {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  padding: 40px 28px;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.category-empty-state h3 {
+  font-family: var(--font-editorial, "Playfair Display", Georgia, serif);
+  font-size: 1.375rem;
+  color: #111111;
+  margin: 0 0 8px;
+}
+
+.category-empty-state p {
+  font-size: 0.95rem;
+  color: #4b5563;
+  margin: 0 auto;
+  max-width: 520px;
+}
+
 @media (max-width: 768px) {
   .article-inrto {
     font-size: 1.125rem;
@@ -5505,13 +5510,20 @@ article:hover .card-media img {
 .homepage-sidebar {
   position: -webkit-sticky;
   position: sticky;
-  top: var(--sidebar-sticky-top, 68px);
+  top: var(--sidebar-sticky-top, 72px);
   align-self: start;
   display: flex;
   flex-direction: column;
   gap: 20px;
   width: 100%;
   max-width: 340px;
+}
+
+.homepage-main-content.is-sticky-short-main {
+  position: -webkit-sticky;
+  position: sticky;
+  top: var(--main-sticky-top, 72px);
+  align-self: start;
 }
 
 .sidebar-widget {
@@ -5963,6 +5975,11 @@ article:hover .card-media img {
     top: auto;
     max-width: 100%;
     margin-top: 20px;
+  }
+
+  .homepage-main-content.is-sticky-short-main {
+    position: static;
+    top: auto;
   }
 
   .hero-feature img {
@@ -7608,6 +7625,10 @@ article:hover .card-media img {
   font-weight: 700;
   color: #111111;
   margin: 4px 0 8px;
+}
+
+.category-archive-hero h1:only-child {
+  margin: 0;
 }
 
 .tag-archive-hero p,
